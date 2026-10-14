@@ -1,0 +1,11 @@
+requests
+beautifulsoup4
+pypdf
+python-docx
+chromadb
+python-dotenv
+sentence-transformers
+langchain-text-splitters
+groq
+pydantic
+streamlit

@@ -1,0 +1,20 @@
+# Environment variables & secrets
+.env
+.streamlit/secrets.toml
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.backup
+
+# Vector DB storage & local files
+local_chroma_db/
+uploads/
+*.tmp
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

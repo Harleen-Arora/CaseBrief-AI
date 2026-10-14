@@ -1,0 +1,3 @@
+"""
+CaseBrief AI components package.
+"""
