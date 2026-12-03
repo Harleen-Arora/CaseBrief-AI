@@ -415,8 +415,11 @@ Rules:
 
 print("Prompt guardrails and safety checker loaded")
 
+import os
+import streamlit as st
 
-_env_groq_key = os.environ.get("GROQ_API_KEY")
+_env_groq_key = st.secrets.get("GROQ_API_KEY", os.getenv("GROQ_API_KEY"))
+# _env_groq_key = os.environ.get("GROQ_API_KEY")
 groq_client = Groq(api_key=_env_groq_key) if _env_groq_key else None
 print("Groq API Client initialized using GROQ_API_KEY" if _env_groq_key
       else "GROQ_API_KEY not set yet - LLM answers will be unavailable until it is.")
